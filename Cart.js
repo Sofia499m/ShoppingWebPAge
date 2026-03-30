@@ -198,9 +198,9 @@ const addCartToHTML = () => {
                 <div class="name">${product.name}</div>
                 <div class="Total Price">€${(product.price * cart.quantity).toFixed(2)}</div>
                 <div class="quantity">
-                    <span class="minus" data-id="${product.id}">&lt;</span>
+                    <span class="minus" data-id="${product.id}"> - </span>
                     <span class="num">${cart.quantity}</span>
-                    <span class="plus" data-id="${product.id}">&gt;</span>
+                    <span class="plus" data-id="${product.id}"> + </span>
                 </div>
             `;
             listCartHTML.appendChild(newCart);

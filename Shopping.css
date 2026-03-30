@@ -1,10 +1,16 @@
-/* Cart Icon Style*/
-.icons {
-    list-style: none;
+/*header*/
+header{
     display: flex;
-    color: rgb(144, 88, 255);
-    text-decoration: none;
-    font-size: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.icons_cart {
+    color: #7F77DD;
+}
+.title_header{
+    grid-column: span 4;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 /*products*/
 .Products_countainer{
@@ -15,41 +21,34 @@
     padding: 10px;
     width: 100%;
 }
-/*Product Category*/
-.product-category {
-    display: flex;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));  /* Auto adjusts columns, with a minimum width of 300px per column */
-    gap: 30px; /* Adds space between items */
-    grid-column: 1 / -1;
-}
 /*title for all produts*/
-.title{
-    grid-column: span 4;
-    font-family: "Tangerine";
-    font-size: 3vh;
-    height: 80px;
-    font-size: 30px;
+.product-img-wrapper {
+    background: #EEEDFE;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
 }
-.img1{
-    width: 200px;
-    height: 200px;
-}
-button{
-    width: 100px;
-    height: 60px;
-    background-color: rgb(144, 88, 255);
-    cursor: pointer;
-    font-family: "Markazi Text";
-    font-size: 15px;
-}
+.img1 { width: 120px; height: 120px; object-fit: contain; }
+button { height: auto; padding: 8px 16px; border-radius: 8px; font-size: 14px; }
+.addcart { background: #7F77DD; color: white; border: none; }
+.addcart:hover { background: #534AB7; }
 .product{
-    background-color: #eeeee6;
-    font-family: "Markazi Text", serif;
-    font-size: x-large;
-    filter: drop-shadow(0 5px 10px #0009);
-    width: 100%;
+    background: white;
+    border: 0.5px solid #e0e0d8;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s;
 }
-
+.product:hover { border-color: #bbb; }
+.product_Detiles h4{
+    height: 380px;                  
+    display: flex;                  
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
 p{
     font-size: 27px;
 }
@@ -61,15 +60,18 @@ p{
 }
 
 .likes {
-    color: black;
-    font-size: 18px;
-    transition: transform 0.2s;
-    cursor: pointer;
+     position: absolute;
+    top: 10px; right: 10px;
+    background: white;
+    border: 0.5px solid #e0e0d8;
+    border-radius: 50%;
+    width: 32px; height: 32px;
+    display: flex; align-items: center; justify-content: center;
 }
 
 .likes :hover {
     transform: scale(1.2);
-    color: rgb(233, 131, 41);
+    color: #534AB7;
 }
 .likes .icon-likes-span{
     color:black;
@@ -77,5 +79,5 @@ p{
 }
 .icon-likes-span :hover {
     transform: scale(1.0);
-    color: rgb(233, 131, 41);
+    color:#7F77DD;
 }
